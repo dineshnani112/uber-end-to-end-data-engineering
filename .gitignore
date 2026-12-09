@@ -12,3 +12,7 @@ wheels/
 .env
 
 not_for_you/
+.env
+.venv/
+__pycache__/
+*.pyc
