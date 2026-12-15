@@ -22,42 +22,42 @@
   },
   {
     "city_id": 4,
-    "city": "Houston",
+    "city": "Houstonz",
     "state": "TX",
     "region": "South",
     "updated_at" : "2026-12-14T07:09:16.300+00:00"
   },
   {
     "city_id": 5,
-    "city": "Phoenix",
+    "city": "Phoenixz",
     "state": "AZ",
     "region": "Southwest",
     "updated_at" : "2026-12-14T07:09:16.300+00:00"
   },
   {
     "city_id": 6,
-    "city": "Philadelphia",
+    "city": "Philadelphiaz",
     "state": "PA",
     "region": "Northeast",
     "updated_at" : "2026-12-14T07:09:16.300+00:00"
   },
   {
     "city_id": 7,
-    "city": "San Antonio",
+    "city": "San Antonioz",
     "state": "TX",
     "region": "South",
     "updated_at" : "2026-12-14T07:09:16.300+00:00"
   },
   {
     "city_id": 8,
-    "city": "San Diego",
+    "city": "San Diegoz",
     "state": "CA",
     "region": "West",
     "updated_at" : "2026-12-14T07:09:16.300+00:00"
   },
   {
     "city_id": 9,
-    "city": "Dallas",
+    "city": "Dallasz",
     "state": "TX",
     "region": "South",
     "updated_at" : "2026-12-14T07:09:16.300+00:00"
