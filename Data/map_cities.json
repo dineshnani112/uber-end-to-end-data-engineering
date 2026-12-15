@@ -8,10 +8,10 @@
   },
   {
     "city_id": 2,
-    "city": "Los Angelas",
+    "city": "Las Vegas",
     "state": "CA",
     "region": "West",
-    "updated_at" : "2026-12-14T07:09:16.300+00:00"
+    "updated_at" : "2026-12-14T20:09:16.300+00:00"
   },
   {
     "city_id": 3,
